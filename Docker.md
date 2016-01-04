@@ -1,6 +1,6 @@
-# Docker
+## Intro:
 
-## Topics:
+De volgende onderdelen worden behandeld op deze pagina:
 * Dockerhub
 * Dockerfile
 * Data volumes
