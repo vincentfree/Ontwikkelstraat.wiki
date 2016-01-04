@@ -28,6 +28,7 @@ Als het goed is staat er een nieuwe image bij, waarbij zowel de repository naam 
 Gebruik [tag](https://docs.docker.com/engine/reference/commandline/tag/) om een naam aan de repository toe te voegen
 voorbeeld:
     docker tag <id van image> atostsnoord/test:v1
+
 Resultaat:
 
 ### Data volumes
