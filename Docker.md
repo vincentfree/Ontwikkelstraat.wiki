@@ -1,8 +1,11 @@
 # Docker
 
 ## Topics:
+* Dockerhub
 * Dockerfile
 * Data volumes
+
+###Dockerhub
 
 ### Dockerfile
 Opbouw van een Dockerfile:
@@ -15,6 +18,16 @@ Opbouw van een Dockerfile:
 
 Gebruik van Dockerfile:
 
+Navigeer naar directory waar de Dockerfile staat en voer het volgende commando uit:
+    docker build
+
+Controleer of er een nieuwe image aan je lokale repository is toegevoegd met
+    docker images
+Als het goed is staat er een nieuwe image bij, waarbij zowel de repository naam als tag <none> zijn.
+
+Gebruik [tag](https://docs.docker.com/engine/reference/commandline/tag/) om een naam aan de repository toe te voegen
+voorbeeld:
+   docker tag <id van image> atostsnoord/test:v1
 Resultaat:
 
 ### Data volumes
