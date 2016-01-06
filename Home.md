@@ -51,6 +51,8 @@ Volg de volgende stappen om een repository toe te voegen:
 * Klaar
 
 Om een CI test toe te voegen voor specifieke situatie, dient een .travis.yml bestand toe te worden gevoegd aan je project. Travis gebruik dit bestand en voert op basis van de specificaties hierbinnen de tests uit. Een enkele regel als `language: java` is al voldoende voor Travis om een enkele specificatie aan te brengen
-    language: java
+```yml
+language: java
 jdk:
   - oraclejdk8
+```
