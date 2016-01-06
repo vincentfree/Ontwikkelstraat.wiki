@@ -5,7 +5,7 @@ De volgende onderdelen worden behandeld op deze pagina:
 * Dockerfile
 * Data volumes
 
-###Dockerhub
+### [Dockerhub](http://hub.docker.com)
 
 ### Dockerfile
 #### Opbouw van een Dockerfile:
