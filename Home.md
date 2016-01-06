@@ -17,3 +17,10 @@ De volgende onderdelen worden behandeld
 GitHub is een web-based repository ontwikkeld op [Git](https://git-scm.com/). Boven op de functionaliteiten aan Git rocht het zich vooral op om mensen eenvoudig te laten samenwerken aan projecten. Om meer te weten te komen over GitHub, kijk dan vooral op hun [website](https://github.com/about). Hieronder gaan wij iets dieper in op pull requests.
 
 ##### Pull Request
+Een pull request kan worden geopend wanneer er een branch is gemaakt en een wijziging heeft plaats gevonden. GitHub adviseerde tijdens de presentatie om vooral niet te lang te wachten met het openen van een pull request. Het idee hierachter is om deelnemers van het project, zo snel mogelijk inzicht te geven in welke wijzigingen er gaan komen of hebben plaatsgevonden binnen deze branch.
+
+Je kunt het zelf proberen door de volgende stappen te ondernemen:
+* Ga naar het tabblad <>Code
+* Klik op de knop 'branch'
+* Selecteer een branch (bijvoorbeeld develop)
+* Klik nogmaals op de knop branch en typ een nieuwe branch naam in (b.v. pull-request-test) en druk op 'create branch'
