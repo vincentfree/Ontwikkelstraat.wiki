@@ -23,4 +23,4 @@ Je kunt het zelf proberen door de volgende stappen te ondernemen:
 * Ga naar het tabblad <>Code
 * Klik op de knop 'branch'
 * Selecteer een branch (bijvoorbeeld develop)
-* Klik nogmaals op de knop branch en typ een nieuwe branch naam in (b.v. pull-request-test) en druk op 'create branch'
+* Klik nogmaals op de knop branch en typ een nieuwe branch naam in (b.v. pull-request-test) en druk op `create branch`
