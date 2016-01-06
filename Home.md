@@ -14,4 +14,4 @@ De volgende onderdelen worden behandeld
 
 
 #### Github
-Github is een web repository ontwikkeld op (Git)[https://git-scm.com/].
+Github is een web repository ontwikkeld op [Git](https://git-scm.com/)
