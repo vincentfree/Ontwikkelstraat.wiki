@@ -24,3 +24,7 @@ Je kunt het zelf proberen door de volgende stappen te ondernemen:
 * Klik op de knop `branch`
 * Selecteer een branch (bijvoorbeeld `develop`)
 * Klik nogmaals op de knop `branch` en typ een nieuwe branch naam in (b.v. `pull-request-test`) en druk op `create branch`
+* Breng binnen de net aangemaakte branch een wijziging aan (bijvoorbeeld een kleine wijziging aan de Readme.md file)
+* Ga weer naar de `<>Code` tab voor jouw branch en klik op Pull request
+* Selecteer als "base"`develop` en als "compare" jouw branch.
+* Als het goed is krijg je nu de gelgenheid om de functionaliteiten van de pull request te bekijken
