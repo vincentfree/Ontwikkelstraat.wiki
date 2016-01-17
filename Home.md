@@ -29,7 +29,7 @@ Een pull request kan worden geopend wanneer er een branch is gemaakt en een wijz
 
 Je kunt het zelf proberen door de volgende stappen te ondernemen:
 
-> Gebruik de ![Fork button](https://pklxea-bn1306.files.1drv.com/y3pmMwSm0caouCKovAlVt-W2Gz9q8hjSpV2U2RJYjsOSBbuICu8O9UidzVQnEQtGvqwDb6lX8Do2aSRDJOGCdyEgKGiv3NWmEIqhQLwOwJ2NU0OmHUrqDm56rvxkFi7FxMAElSEqBfXfvUlMCyVRGkOhpjusbzn9j3fqz6EnADuVz8/Fork_button.png) om een eigen instantie te maken van dit project.
+> Gebruik de ![Fork button](https://www.dropbox.com/home/Photos?preview=Fork_button.png) om een eigen instantie te maken van dit project.
 
 * Ga naar het tabblad [`<>Code`](https://github.com/vincentfree/Ontwikkelstraat)
 * Klik op de knop `branch`
