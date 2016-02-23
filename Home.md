@@ -29,7 +29,7 @@ Een pull request kan worden geopend wanneer er een branch is gemaakt en een wijz
 
 Je kunt het zelf proberen door de volgende stappen te ondernemen:
 
-> Gebruik de ![Fork button](https://www.dropbox.com/home/Photos?preview=Fork_button.png) om een eigen instantie te maken van dit project.
+> Gebruik de ![Fork button](https://github.com/vincentfree/Ontwikkelstraat/blob/master/src/main/resources/forkbutton.png) om een eigen instantie te maken van dit project.
 
 * Ga naar het tabblad [`<>Code`](https://github.com/vincentfree/Ontwikkelstraat)
 * Klik op de knop `branch`
